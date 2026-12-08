@@ -17,7 +17,7 @@ I am also pursuing a Professional Master's Degree in Computer Systems at Riga No
 - **Technical:** Automated Production Equipment, Machine Troubleshooting, Technical Problem-Solving
 - **Quality:** Quality Control, Supplier Quality Management, First Article Inspection, KAIZEN, POKA-YOKE
 - **Management:** Operations Management, Project Coordination, Team Leadership
-- **Technology:** Python, Microsoft Office, Data Analysis, Computer Systems
+- **Technology:** Microsoft Office, Data Analysis, Computer Systems
 
 ## 🎓 Education
 
@@ -28,11 +28,13 @@ I am also pursuing a Professional Master's Degree in Computer Systems at Riga No
 ## 💻 Projects
 
 ### MySupport4U – AI Marketing Agency
+
 An AI marketing agency project exploring AI-powered workflows, digital marketing operations and automated task management.
 
 [View Project](https://github.com/sathishn1006/mysupport4u-ai-marketing-agency)
 
 ### Programming for Data Science
+
 Coursework, exercises and projects developed during my Programming for Data Science studies.
 
 [View Repository](https://github.com/sathishn1006/programming-for-data-science)
